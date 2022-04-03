@@ -1,6 +1,6 @@
-Welcome to the ServicioLicorera wiki!
+# Welcome to the ServicioLicorera wiki!
 
-Este es el inicio del proyecto
+## Este es el inicio del proyecto
 
 En principio buscamos desarrollar un gestor de inventario para el control de los productos en una licoreria
 
